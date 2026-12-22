@@ -10,11 +10,11 @@
     <div class="self-center relative">
       <button
         role="navigation"
-        class="p-2 hover:cursor-pointer hover:text-green hover:underline active:outline active:outline-dashed active:outline-green"
+        class="p-2 hover:cursor-pointer hover:text-green hover:underline active:outline active:outline-dashed active:outline-green rounded-md transition-colors duration-200"
         (click)="siteMenu.showMenu()">
-        <div class="flex">
-          <i class="self-center h-6 w-6 text-2xl mr-2 fa-solid fa-bars"></i>
-          <h1 class="self-center text-xl font-spartan font-bold">Menu</h1>
+        <div class="flex items-center">
+          <i class="self-center h-6 w-6 text-xl mr-2 fa-solid fa-bars"></i>
+          <h1 class="self-center text-lg font-spartan font-bold">Menu</h1>
         </div>
       </button>
       <fp-pop-menu #siteMenu [closeOnClick]="true">
