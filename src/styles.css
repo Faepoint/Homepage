@@ -3,8 +3,8 @@
 @import 'animate.css';
 
 @font-face {
-  font-family: 'Stifly';
-  src: url('assets/font/stifly.ttf') format('truetype');
+  font-family: 'Front Page Neue';
+  src: url('assets/font/Front-Page-Neue.woff') format('woff');
   font-weight: normal;
   font-style: normal;
 }

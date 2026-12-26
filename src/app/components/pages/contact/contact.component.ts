@@ -1,9 +1,13 @@
 import { Component } from '@angular/core';
-import { FpAnchorDirective } from '@faepoint/fp-uilib';
+import { FpButton, FpGlassPane } from '@faepoint/fp-uilib';
 
 @Component({
   selector: 'app-contact',
-  imports: [FpAnchorDirective],
+  imports: [FpGlassPane, FpButton],
   templateUrl: './contact.component.html'
 })
-export class ContactComponent {}
+export class ContactComponent {
+  sendEmail() {
+    window.location.href = 'mailto:business@faepoint.com';
+  }
+}

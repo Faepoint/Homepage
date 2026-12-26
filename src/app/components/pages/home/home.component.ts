@@ -1,12 +1,12 @@
 import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
-import { Router } from '@angular/router';
-import { FpButton, FpHangar, FpHeroPanel, FpModal, FpTypewriterService } from '@faepoint/fp-uilib';
+import { Router, RouterLink } from '@angular/router';
+import { FpButton, FpGlassPane, FpHangar, FpTypewriterService } from '@faepoint/fp-uilib';
 import { Observable } from 'rxjs';
 
 @Component({
   selector: 'app-home',
-  imports: [CommonModule, FpHeroPanel, FpButton, FpModal, FpHangar],
+  imports: [CommonModule, FpGlassPane, FpHangar, FpButton, RouterLink],
   templateUrl: './home.component.html'
 })
 export class HomeComponent implements OnInit {

@@ -1,15 +1,16 @@
-import { NgTemplateOutlet } from '@angular/common';
-import { afterNextRender, Component, HostListener, signal } from '@angular/core';
-import { RouterLink, RouterOutlet } from '@angular/router';
-import { FpAnchorDirective, FpFooter, FpPopMenu } from '@faepoint/fp-uilib';
+import { afterNextRender, Component, HostListener, inject, signal } from '@angular/core';
+import { Router, RouterOutlet } from '@angular/router';
+import { FpFooter } from '@faepoint/fp-uilib';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, FpFooter, FpPopMenu, NgTemplateOutlet, FpAnchorDirective],
+  imports: [RouterOutlet, FpFooter],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
+  router = inject(Router);
+
   isMobile = signal(false);
 
   constructor() {
@@ -21,5 +22,9 @@ export class AppComponent {
   @HostListener('window:resize', ['$event'])
   onResize(event: Event) {
     this.isMobile.set(window.innerWidth <= 768);
+  }
+
+  navHome() {
+    this.router.navigate(['/']);
   }
 }

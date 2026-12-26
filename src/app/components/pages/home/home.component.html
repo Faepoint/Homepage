@@ -1,184 +1,71 @@
-<div class="block min-h-screen">
-  <header class="text-center">
-    <div>
-      <img src="assets/img/faepoint_logo_tp.png" class="max-w-[12rem] md:max-w-3xs mx-auto" alt="The silhouette of a pointed Elf ear" />
-      <h1 class="text-3xl md:text-4xl font-thin text-offblack">
-        We do
-        <span class="bg-black/10 p-0.5">
-          {{ typedHeader | async }}
-          <span class="animate-ping pr-0.5" [ariaHidden]="true">|</span>
-        </span>
-      </h1>
-      <h2 class="text-xl md:text-2xl font-thin text-offblack mt-3">Web technologies company from Colorado</h2>
-    </div>
-  </header>
+<div class="min-h-screen flex flex-col items-center justify-center gap-10 py-10 md:py-20">
+  <!-- Hero -->
+  <div class="text-center">
+    <h1 class="text-[3.5rem] md:text-[5rem] font-headings font-bold text-purple whitespace-nowrap">We make stuff.</h1>
+  </div>
 
-  <section class="mt-10 mb-5">
-    <div class="w-full overflow-hidden leading-none">
-      <svg class="block w-full fill-purple" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 59" preserveAspectRatio="none">
-        <path d="M0,60 Q300,0 600,30 T1200,18 L1200,60 L0,60 Z" />
-      </svg>
-    </div>
+  <!-- Leaflet Projects -->
+  <fp-glass-pane class="block w-full">
+    <div class="md:p-3">
+      <h2 class="text-4xl font-headings text-offblack py-3 mb-5">Our Projects:</h2>
 
-    <div class="bg-purple text-timberwolf px-2 py-5">
-      <div class="md:max-w-xl 2xl:max-w-3xl md:mx-auto">
-        <div class="flex">
-          <h1 class="flex-1/3 text-right text-3xl md:text-5xl font-thin font-bold border-r-4 pr-5 mr-5 border-timberwolf">
-            Like.
-            <br />
-            Magic.
-          </h1>
+      <!-- Horizontal Carousel -->
+      <div class="snap-x snap-mandatory overflow-x-auto flex gap-4 mt-5 md:w-fit mx-auto">
+        <!-- Item -->
+        <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
+          <fp-hanger [classes]="'bg-[#5f96b9]'">
+            <img
+              src="assets/img/template_thumbnails/leaflet.png"
+              class="w-full pt-8 max-w-80 rounded-md mx-auto"
+              alt="The Leaflet logo, featuring a 20-sided playing die emerging from a pair of leaves." />
 
-          <div class="flex-2/3">
-            <p class="italic md:text-lg">"Any sufficiently advanced technology is indistinguishable from magic."</p>
-            <p class="font-bold text-right mt-2">&ndash; Arthur C. Clarke</p>
-          </div>
+            <h2 class="font-spartan font-bold text-center">Web Platform</h2>
+
+            <img
+              src="assets/img/template_thumbnails/leaflet_main.png"
+              class="w-full mt-8 max-w-80 rounded-md mx-auto border-2"
+              alt="A screenshot of the Leaflet interface, featuring a navigation bar, a series of note entries, and a list of members." />
+
+            <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 my-5">
+              <p class="font-spartan">
+                For tabletop players, game masters, and writers: Leaflet turns scattered campaign notes into a living wiki — linking lore, tracking
+                details, and keeping every world consistent, automatically.
+              </p>
+            </div>
+
+            <div class="text-center">
+              <fp-button [type]="'submit'" (onClick)="openLink('https://leaflet.page')">
+                <div class="flex items-center gap-1.5">
+                  <p>Check it out</p>
+                  <div>
+                    <i class="text-sm fa-solid fa-up-right-from-square"></i>
+                  </div>
+                </div>
+              </fp-button>
+            </div>
+          </fp-hanger>
+        </div>
+
+        <!-- Item -->
+        <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
+          <fp-hanger [classes]="'bg-purple'">
+            <div class="px-5">
+              <div class="text-center pt-5">
+                <i class="text-4xl fa-solid fa-wrench"></i>
+              </div>
+              <p class="font-headings text-center text-3xl mt-3">Coming soon...</p>
+
+              <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 my-5">
+                <p class="font-spartan">We've got another project in the works. Check back soon for details!</p>
+              </div>
+            </div>
+          </fp-hanger>
         </div>
       </div>
     </div>
+  </fp-glass-pane>
 
-    <div class="w-full overflow-hidden leading-none">
-      <svg
-        class="block w-full fill-purple -scale-y-100 -scale-x-100"
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 1200 59"
-        preserveAspectRatio="none">
-        <path d="M0,60 Q300,0 600,30 T1200,18 L1200,60 L0,60 Z"></path>
-      </svg>
-    </div>
-  </section>
-
-  <fp-hero-panel [top]="'slant'" [bottom]="'slant'" [bgColor]="'bg-gray-50'">
-    <div class="text-center mb-10">
-      <h2 class="text-3xl md:text-5xl font-stifly mb-4">Delivering Excellence</h2>
-      <p class="font-thin text-xl max-w-2xl mx-auto">Web solutions that work.</p>
-    </div>
-
-    <div class="md:max-w-5xl xl:max-w-6xl mx-auto font-spartan text-lg text-purple">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-        <div class="bg-white/50 p-6 rounded-lg border border-purple/30">
-          <p class="mb-4">
-            <strong class="text-xl">Driven by Design</strong>
-            &ndash; In a marketplace where cutting corners is commonplace, we're aiming higher than
-            <em>just good enough.</em>
-            Faepoint Software is your partner for the perfect solution.
-          </p>
-        </div>
-
-        <div class="bg-white/50 p-6 rounded-lg border border-purple/30">
-          <p class="mb-4">
-            <strong class="text-xl">Resilient</strong>
-            &ndash; Backed by years of experience in the software industry with the credentials to back it up.
-          </p>
-        </div>
-
-        <div class="bg-white/50 p-6 rounded-lg border border-purple/30">
-          <p class="mb-4">
-            <strong class="text-xl">Original</strong>
-            &ndash; We're building practical systems that solve real problems &ndash; with a touch of flair.
-          </p>
-        </div>
-
-        <div class="bg-white/50 p-6 rounded-lg border border-purple/30">
-          <p class="mb-4">
-            <strong class="text-xl">Workable</strong>
-            &ndash; Because we know that one size doesn't fit all. Our solutions are adaptable and personalized for your specific needs.
-          </p>
-        </div>
-      </div>
-    </div>
-  </fp-hero-panel>
-
-  <div class="md:max-w-5xl mx-auto my-8">
-    <div class="text-center mb-7">
-      <h2 class="text-3xl md:text-5xl font-stifly mb-1">Portfolio</h2>
-      <p class="font-thin text-xl">Consult our arcane archive.</p>
-    </div>
-
-    <p class="font-spartan text-center text-lg">
-      Visit our curated collection of projects and templates for a diverse sample of our past efforts, ongoing projects, and design philosophy.
-    </p>
-
-    <!-- Horizontal Carousel -->
-    <div class="snap-x snap-mandatory overflow-x-auto flex gap-4 mt-5">
-      <div class="snap-start shrink-0 max-w-80">
-        <fp-hanger
-          [classes]="'bg-[#5f96b9] outline-purple hover:cursor-pointer hover:bg-purple active:brightness-75'"
-          (click)="openLink('https://leaflet.page')">
-          <h1 class="font-stifly text-4xl mt-5 text-center">Leaflet</h1>
-          <h2 class="font-spartan font-bold text-center">Web Platform</h2>
-
-          <img
-            src="assets/img/template_thumbnails/leaflet.png"
-            class="w-full py-8 max-w-80 rounded-md mx-auto"
-            alt="A thumbnail of a note organization website" />
-          <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 mt-3">
-            <p class="font-spartan">Draft notes, link ideas, and track stories with this powerful companion for Tabletop Role Playing Games.</p>
-          </div>
-        </fp-hanger>
-      </div>
-
-      <div class="snap-start shrink-0 max-w-80">
-        <fp-hanger
-          [classes]="'bg-[#ce4760] outline-purple hover:cursor-pointer hover:bg-purple active:brightness-75'"
-          (click)="openLink('https://templates.faepoint.com/cookies')">
-          <h1 class="font-stifly text-4xl mt-5 text-center">Cookie Zone</h1>
-          <h2 class="font-spartan font-bold text-center">Website Template</h2>
-
-          <img
-            src="assets/img/template_thumbnails/cookies.png"
-            class="mt-5 w-full max-w-80 rounded-md mx-auto"
-            alt="A thumbnail image of a boutique bakery homepage" />
-          <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 mt-3">
-            <p class="font-spartan">A colorful and playful homepage for a boutique cookie shop, complete with details and a call to action.</p>
-          </div>
-        </fp-hanger>
-      </div>
-
-      <div class="snap-start shrink-0 max-w-80">
-        <fp-hanger
-          [classes]="'bg-[#815355] outline-purple hover:cursor-pointer hover:bg-purple active:brightness-75'"
-          (click)="openLink('https://templates.faepoint.com/wedding')">
-          <h1 class="font-stifly text-4xl mt-5 text-center">Wedding</h1>
-          <h2 class="font-spartan font-bold text-center">Website Template</h2>
-
-          <img
-            src="assets/img/template_thumbnails/wedding.png"
-            class="mt-5 w-full max-w-80 rounded-md mx-auto"
-            alt="A thumbnail image of a couple's wedding announcement webpage" />
-          <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 mt-3">
-            <p class="font-spartan">An elegant page to share details about your wedding or event.</p>
-          </div>
-        </fp-hanger>
-      </div>
-    </div>
+  <div class="text-center">
+    <a class="underline hover:no-underline focus:border border-dashed font-spartan text-xl" [routerLink]="['/contact']">Contact us</a>
   </div>
 </div>
-
-<!-- Social links -->
-<div class="fixed bottom-1 right-1 md:bottom-5 md:right-5">
-  <fp-button [type]="'submit'" (onClick)="socialMediaModal.open()"><p>Follow us on social media!</p></fp-button>
-</div>
-
-<fp-modal #socialMediaModal>
-  <h1 class="font-stifly text-3xl text-center">Connect with us!</h1>
-  <p class="text-center">Follow us on these platforms to stay up to date on everything we're up to!</p>
-
-  <div class="m-3 w-fit mx-auto">
-    <a
-      class="inline-block w-fit text-center p-5 mx-1 rounded-md cursor-pointer bg-white hover:brightness-90 active:brightness-75 focus:outline-fp-ui-focus-outline focus:outline-2"
-      href="https://www.instagram.com/faepoint.software/"
-      target="_blank">
-      <i class="text-3xl fa-brands fa-instagram"></i>
-      <p class="text-sm font-bold">Instagram</p>
-    </a>
-
-    <a
-      class="inline-block w-fit text-center p-5 mx-1 rounded-md cursor-pointer bg-white hover:brightness-90 active:brightness-75 focus:outline-fp-ui-focus-outline focus:outline-2"
-      href="https://bsky.app/profile/faepoint.com"
-      target="_blank">
-      <i class="text-3xl fa-brands fa-bluesky"></i>
-      <p class="text-sm font-bold">Bluesky</p>
-    </a>
-  </div>
-</fp-modal>

@@ -2,7 +2,7 @@
 @config "../tailwind.config.js";
 
 @theme {
-  --font-stifly: 'Stifly', 'sans-serif';
+  --font-headings: 'Front Page Neue', 'sans-serif';
   --font-spartan: 'League Spartan', sans-serif;
   --font-thin: 'Scope One', 'serif';
 
