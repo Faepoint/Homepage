@@ -5,65 +5,65 @@
   </div>
 
   <!-- Leaflet Projects -->
-  <fp-glass-pane class="block w-full">
-    <div class="md:p-3">
-      <h2 class="text-4xl font-headings text-offblack py-3 mb-5">Our Projects:</h2>
+  <!-- <fp-glass-pane class="block w-full"> -->
+  <div class="md:p-3">
+    <h2 class="text-4xl font-headings text-offblack py-3 mb-5">Our Projects:</h2>
 
-      <!-- Horizontal Carousel -->
-      <div class="snap-x snap-mandatory overflow-x-auto flex gap-4 mt-5 md:w-fit mx-auto">
-        <!-- Item -->
-        <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
-          <fp-hanger [classes]="'bg-[#5f96b9]'">
-            <img
-              src="assets/img/template_thumbnails/leaflet.png"
-              class="w-full pt-8 max-w-80 rounded-md mx-auto"
-              alt="The Leaflet logo, featuring a 20-sided playing die emerging from a pair of leaves." />
+    <!-- Horizontal Carousel -->
+    <div class="snap-x snap-mandatory overflow-x-auto flex gap-4 mt-5 md:w-fit mx-auto">
+      <!-- Item -->
+      <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
+        <fp-hanger [classes]="'bg-[#5f96b9]'">
+          <img
+            src="assets/img/template_thumbnails/leaflet.png"
+            class="w-full pt-8 max-w-80 rounded-md mx-auto"
+            alt="The Leaflet logo, featuring a 20-sided playing die emerging from a pair of leaves." />
 
-            <h2 class="font-spartan font-bold text-center">Web Platform</h2>
+          <h2 class="font-spartan font-bold text-center">Web Platform</h2>
 
-            <img
-              src="assets/img/template_thumbnails/leaflet_main.png"
-              class="w-full mt-8 max-w-80 rounded-md mx-auto border-2"
-              alt="A screenshot of the Leaflet interface, featuring a navigation bar, a series of note entries, and a list of members." />
+          <img
+            src="assets/img/template_thumbnails/leaflet_main.png"
+            class="w-full mt-8 max-w-80 rounded-md mx-auto border-2"
+            alt="A screenshot of the Leaflet interface, featuring a navigation bar, a series of note entries, and a list of members." />
+
+          <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 my-5">
+            <p class="font-spartan">
+              For tabletop players, game masters, and writers: Leaflet turns scattered campaign notes into a living wiki — linking lore, tracking
+              details, and keeping every world consistent, automatically.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <fp-button [type]="'submit'" (onClick)="openLink('https://leaflet.page')">
+              <div class="flex items-center gap-1.5">
+                <p>Check it out</p>
+                <div>
+                  <i class="text-sm fa-solid fa-up-right-from-square"></i>
+                </div>
+              </div>
+            </fp-button>
+          </div>
+        </fp-hanger>
+      </div>
+
+      <!-- Item -->
+      <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
+        <fp-hanger [classes]="'bg-purple'">
+          <div class="px-5">
+            <div class="text-center pt-5">
+              <i class="text-4xl fa-solid fa-wrench"></i>
+            </div>
+            <p class="font-headings text-center text-3xl mt-3">Coming soon...</p>
 
             <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 my-5">
-              <p class="font-spartan">
-                For tabletop players, game masters, and writers: Leaflet turns scattered campaign notes into a living wiki — linking lore, tracking
-                details, and keeping every world consistent, automatically.
-              </p>
+              <p class="font-spartan">We've got another project in the works. Check back soon for details!</p>
             </div>
-
-            <div class="text-center">
-              <fp-button [type]="'submit'" (onClick)="openLink('https://leaflet.page')">
-                <div class="flex items-center gap-1.5">
-                  <p>Check it out</p>
-                  <div>
-                    <i class="text-sm fa-solid fa-up-right-from-square"></i>
-                  </div>
-                </div>
-              </fp-button>
-            </div>
-          </fp-hanger>
-        </div>
-
-        <!-- Item -->
-        <div class="snap-start shrink-0 max-w-2xs lg:max-w-sm">
-          <fp-hanger [classes]="'bg-purple'">
-            <div class="px-5">
-              <div class="text-center pt-5">
-                <i class="text-4xl fa-solid fa-wrench"></i>
-              </div>
-              <p class="font-headings text-center text-3xl mt-3">Coming soon...</p>
-
-              <div class="backdrop-blur-lg bg-white/25 rounded-xl border border-white/18 text-white p-3 my-5">
-                <p class="font-spartan">We've got another project in the works. Check back soon for details!</p>
-              </div>
-            </div>
-          </fp-hanger>
-        </div>
+          </div>
+        </fp-hanger>
       </div>
     </div>
-  </fp-glass-pane>
+  </div>
+  <!-- </fp-glass-pane> -->
 
   <div class="text-center">
     <a class="underline hover:no-underline focus:border border-dashed font-spartan text-xl" [routerLink]="['/contact']">Contact us</a>
